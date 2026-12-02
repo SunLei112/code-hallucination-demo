@@ -11,3 +11,10 @@
 Python、LangChain、langchain-openai、python-dotenv
 
 ## 项目结构
+code-hallucination-demo/
+├── .env.example        # 环境变量模板，填写 API Key
+├── .gitignore          # 忽略不需要提交的文件
+├── evaluator.py        # 幻觉评审模块，负责判断代码是否幻觉
+├── main.py             # 程序入口，调度整个流程
+├── requirements.txt    # 依赖清单
+└── test_cases.py       # 批量测试提示词用例
